@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patang Ghar — Kites for Uttarayan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- Fixed navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">
+      <span class="logo-kite"></span> Patang Ghar
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#kites">Kites</a></li>
+        <li><a href="#manja">Manja</a></li>
+        <li><a href="#festival">Uttarayan</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="sky">
+      <div class="kite k1"><i></i></div>
+      <div class="kite k2"><i></i></div>
+      <div class="kite k3"><i></i></div>
+      <div class="kite k4"><i></i></div>
+    </div>
+
+    <div class="hero-text">
+      <h1>Every kite on the terrace starts here.</h1>
+      <p>Hand-made paper kites and 9-ply manja from the pols of old Ahmedabad. Order before 10 January and pick up at the shop.</p>
+      <div class="hero-actions">
+        <a href="#kites" class="btn btn-main">See this year's kites</a>
+        <a href="#contact" class="btn btn-ghost">Visit the shop</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kites -->
+  <section class="section" id="kites">
+    <h2>Kites</h2>
+    <p class="lead">Every kite is cut, glued and balanced by hand. Pick by size and how windy your terrace gets.</p>
+
+    <div class="kite-list">
+      <article class="kite-item">
+        <div class="kite-art" style="--c1:#D6246E; --c2:#F7A72B"></div>
+        <div>
+          <h3>Chil</h3>
+          <p>Light and quick. Best for low wind and beginners.</p>
+          <span class="price">₹10 each · ₹180 for 20</span>
+        </div>
+      </article>
+      <article class="kite-item">
+        <div class="kite-art" style="--c1:#1E5AA8; --c2:#F2F8FC"></div>
+        <div>
+          <h3>Ghenshiyo</h3>
+          <p>A tail for stability. Stays steady when the wind changes.</p>
+          <span class="price">₹15 each · ₹270 for 20</span>
+        </div>
+      </article>
+      <article class="kite-item">
+        <div class="kite-art" style="--c1:#2E9E5B; --c2:#F7A72B"></div>
+        <div>
+          <h3>Kandil kite</h3>
+          <p>Built to carry a paper lantern after sunset on 14 January.</p>
+          <span class="price">₹40 each</span>
+        </div>
+      </article>
+      <article class="kite-item">
+        <div class="kite-art" style="--c1:#14213D; --c2:#D6246E"></div>
+        <div>
+          <h3>Big Patang</h3>
+          <p>Wide and heavy. For strong afternoon wind and long fights.</p>
+          <span class="price">₹25 each · ₹450 for 20</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Manja -->
+  <section class="section section-ink" id="manja">
+    <h2>Manja</h2>
+    <p class="lead">Our string is coated by hand on Khadia's lanes. No nylon, no Chinese manja — ever.</p>
+
+    <div class="manja-grid">
+      <div class="manja">
+        <div class="reel" style="--r:#D6246E"></div>
+        <h3>6-ply</h3>
+        <p>Soft cut, easy on the fingers. Good for kids and first-timers.</p>
+      </div>
+      <div class="manja">
+        <div class="reel" style="--r:#F7A72B"></div>
+        <h3>9-ply</h3>
+        <p>The terrace favourite. Balanced between cut and strength.</p>
+      </div>
+      <div class="manja">
+        <div class="reel" style="--r:#7EC8E3"></div>
+        <h3>12-ply</h3>
+        <p>For serious paech. Strong, sharp and ready for a long day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Festival -->
+  <section class="section" id="festival">
+    <h2>Uttarayan 2027</h2>
+    <div class="festival">
+      <div class="date-block">
+        <strong>14–15</strong>
+        <span>January</span>
+      </div>
+      <div>
+        <p>Two days when the whole city moves to its rooftops. We stay open late from 1 January so you can stock up after work.</p>
+        <ul class="hours">
+          <li><span>1–10 Jan</span><span>9 am – 11 pm</span></li>
+          <li><span>11–13 Jan</span><span>Open all night</span></li>
+          <li><span>14–15 Jan</span><span>7 am – 2 pm</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-sky" id="contact">
+    <h2>Visit the shop</h2>
+    <div class="contact">
+      <div>
+        <p class="lead">Near Raipur Darwaja, Old City, Ahmedabad. Call ahead for bulk orders above 100 kites.</p>
+        <p class="phone">+91 98765 43210</p>
+      </div>
+      <form class="form" id="orderForm">
+        <label for="name">Your name</label>
+        <input id="name" type="text" required placeholder="Rahul Patel">
+        <label for="qty">How many kites?</label>
+        <input id="qty" type="number" min="1" required placeholder="50">
+        <button type="submit" class="btn btn-main">Reserve kites</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Patang Ghar · Made for Prodigy Infotech Task 01</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
